@@ -1,0 +1,26 @@
+{
+  "categories": [
+    {
+      "id": "tech",
+      "name": "Tech",
+      "podcasts": [
+        {
+          "id": "techcast",
+          "title": "TechCast",
+          "author": "Tech Team",
+          "imageUrl": "https://picsum.photos/300?1",
+          "description": "Actualités et analyses tech.",
+          "episodes": [
+            {
+              "id": "ep1",
+              "title": "IA en 2026 : où on en est",
+              "durationMinutes": 30,
+              "audioUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+              "publishedAt": "2025-12-20"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
